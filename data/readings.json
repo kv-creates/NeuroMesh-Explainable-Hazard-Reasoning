@@ -1,0 +1,1 @@
+[{"node":"lab-west","temperature":52,"smoke_index":0.72,"air_quality":240,"vibration":0.2},{"node":"workshop-east","temperature":31,"smoke_index":0.08,"air_quality":90,"vibration":0.82},{"node":"storage-north","temperature":48,"smoke_index":0.58,"air_quality":190,"vibration":0.75}]
